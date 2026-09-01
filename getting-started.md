@@ -12,6 +12,11 @@ finding.
 The server uses deterministic IDA SDK calls. Optional embedding and reranking
 are separate retrieval helpers and are not required for ordinary analysis.
 
+When an alpha release is published, the GitHub release also includes a source
+bundle with the installer. Verify its `SHA256SUMS`, extract it, and run
+`python install.py` from the extracted directory. The bundle is the easiest
+way to install without cloning the repository.
+
 ## Install
 
 From the repository root:

@@ -101,5 +101,5 @@ environment block when you explicitly provide it. The key is not written to
 `embedder.json`; still treat the client configuration as sensitive.
 
 References: [installer README](https://github.com/GrecAndrei/ida-pro-mcp/blob/master/README.md),
-[client configuration templates](https://github.com/GrecAndrei/ida-pro-mcp/blob/master/client_configs.json),
+[client configuration templates](https://github.com/GrecAndrei/ida-pro-mcp/blob/master/src/ida_pro_mcp/installer/client_configs.json),
 [installer source](https://github.com/GrecAndrei/ida-pro-mcp/tree/master/src/ida_pro_mcp/installer).
