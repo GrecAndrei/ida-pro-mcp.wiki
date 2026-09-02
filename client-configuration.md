@@ -57,10 +57,29 @@ another machine.
 }
 ```
 
-The top-level key is client-specific: many JSON clients use `mcpServers`,
-while some use `servers`, OpenCode uses `mcp`, and Codex uses TOML
-`mcp_servers`. Let the installer generate the client-specific shape when it
-supports that client.
+The top-level key is client-specific:
+- Standard JSON `mcpServers`: Claude Desktop, Cursor, Windsurf, Cline, Roo Code, Gemini CLI, Antigravity, Pi Coding Agent, Prime Agent, ZCode, Kimi Code, MiniMax Code.
+- JSON with `servers`: Copilot CLI, VS Code.
+- JSON with `mcp`: OpenCode (`opencode.json`).
+- JSON5 with nested `mcp.servers`: OpenClaw (`openclaw.json`).
+- TOML with `mcp_servers`: Codex (`config.toml`).
+- YAML with `mcp_servers`: Hermes Agent (`config.yaml`).
+
+Let the installer generate the client-specific shape automatically.
+
+### Automated and Uninstallation Options
+
+For non-interactive unattended installation:
+
+```bash
+python install.py --auto
+```
+
+To cleanly uninstall the MCP server entries, skills, launcher shims, and IDA plugins:
+
+```bash
+python install.py --uninstall
+```
 
 ## Verify the connection
 
